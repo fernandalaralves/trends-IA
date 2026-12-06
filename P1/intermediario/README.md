@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Nota de Transparência e Metodologia
+##  Nota de Transparência e Metodologia
 
 Conforme as diretrizes oficiais da disciplina ("LLM institucional"), a instituição permite o uso de provedores externos em substituição ao ambiente institucional, desde que registrados o provedor e o modelo utilizados, mantendo-se os mesmos critérios de avaliação.
 
