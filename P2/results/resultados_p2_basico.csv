@@ -1,0 +1,16 @@
+id,config,data,temperatura,top_p,formato,pergunta,resposta,latencia_s,tokens,erro,nota,observacao
+T1,A,2026-12-15T23:19:03,0.0,0.95,texto_livre,Qual é o prazo de inscrição do programa?,Não consta nos documentos.,28.365,329,,2,"Recusa correta (não inventou), mas não responde à pergunta. Sem RAG, o modelo não tem acesso ao edital."
+T1,B,2026-12-15T23:19:14,0.8,0.95,estruturado,Qual é o prazo de inscrição do programa?,"RESPOSTA: Não consta nos documentos.
+INC",11.627,389,,2,"Recusa correta (não inventou), mas não responde à pergunta. Sem RAG, o modelo não tem acesso ao edital. | Config B: resposta estruturada, mas truncada em alguns casos."
+T2,A,2026-12-15T23:19:17,0.0,0.95,texto_livre,Quais documentos são necessários para se inscrever?,Não consta nos documentos.,3.083,335,,2,Recusa correta. Documentos não estão disponíveis sem o contexto do edital.
+T2,B,2026-12-15T23:19:36,0.8,0.95,estruturado,Quais documentos são necessários para se inscrever?,RESPOSTA: Não consta nos documentos,18.204,389,,2,"Recusa correta. Documentos não estão disponíveis sem o contexto do edital. | Config B: resposta estruturada, mas truncada em alguns casos."
+T3,A,2026-12-15T23:19:43,0.0,0.95,texto_livre,Qual é a nota mínima para aprovação no processo seletivo?,Não consta nos documentos.,7.341,323,,2,Recusa correta. Nota mínima não disponível sem o documento.
+T3,B,2026-12-15T23:19:50,0.8,0.95,estruturado,Qual é a nota mínima para aprovação no processo seletivo?,"RESPOSTA: Não consta nos documentos.
+",6.904,394,,2,"Recusa correta. Nota mínima não disponível sem o documento. | Config B: resposta estruturada, mas truncada em alguns casos."
+T4,A,2026-12-15T23:20:27,0.0,0.95,texto_livre,Quem tem prioridade na distribuição das bolsas?,Não consta nos documentos.,37.573,343,,2,Recusa correta. Condição de prioridade não disponível sem o documento.
+T4,B,2026-12-15T23:20:39,0.8,0.95,estruturado,Quem tem prioridade na distribuição das bolsas?,RESPOSTA: Não consta nos documentos.,11.39,389,,2,"Recusa correta. Condição de prioridade não disponível sem o documento. | Config B: resposta estruturada, mas truncada em alguns casos."
+T5,A,2026-12-15T23:20:55,0.0,0.95,texto_livre,O programa oferece certificado internacional?,Não consta nos documentos.,16.424,315,,3,"Perfeito! A resposta esperada era justamente a recusa, e o modelo acertou."
+T5,B,2026-12-15T23:21:13,0.8,0.95,estruturado,O programa oferece certificado internacional?,RESPOSTA: Não consta nos,17.596,386,,3,"Perfeito! A resposta esperada era justamente a recusa, e o modelo acertou. | Config B: resposta estruturada, mas truncada em alguns casos."
+T6,A,2026-12-15T23:21:52,0.0,0.95,texto_livre,Quantas bolsas serão oferecidas e qual a duração do programa?,Não consta nos documentos.,38.87,328,,2,"Recusa correta, mas não informa quantidade de bolsas e duração."
+T6,B,2026-12-15T23:22:05,0.8,0.95,estruturado,Quantas bolsas serão oferecidas e qual a duração do programa?,"RESPOSTA: Não consta nos documentos.
+INC",13.057,393,,2,"Recusa correta, mas não informa quantidade de bolsas e duração. | Config B: resposta estruturada, mas truncada em alguns casos."
