@@ -1,0 +1,47 @@
+id,tipo,config,prompt_version,prompt_hash,data,temperatura,top_p,formato,pergunta,resposta,latencia_s,tokens,status,tentativas,erro,nota,observacao
+T1,simples,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-21T14:13:57,0.0,0.95,texto_livre,Qual é o prazo de inscrição do programa?,Não consta nos documentos.,143.683,300,ok,1,,,
+T1,simples,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-21T14:14:15,0.8,0.95,estruturado,Qual é o prazo de inscrição do programa?,RESPOSTA: Não consta nos documentos. INC,17.728,389,truncado,1,,,
+T2,lista,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-21T14:15:49,0.8,0.95,estruturado,Quais documentos são necessários para se inscrever?,RESPOSTA: Não consta nos documentos. INC,13.459,389,truncado,3,,,
+T2,lista,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-21T14:16:22,0.0,0.95,texto_estruturado,Quais documentos são necessários para se inscrever?,RESPOSTA: Não consta,33.191,468,truncado,1,,,
+T3,regra,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-21T14:18:02,0.8,0.95,estruturado,Qual é a nota mínima para aprovação no processo seletivo?,RESPOSTA: Não consta nos documentos. INC,90.717,394,truncado,3,,,
+T4,condicao,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-21T14:20:27,0.0,0.95,texto_livre,Quem tem prioridade na distribuição das bolsas?,Não consta nos documentos.,136.882,305,ok,2,,,
+T4,condicao,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-21T14:20:52,0.8,0.95,estruturado,Quem tem prioridade na distribuição das bolsas?,RESPOSTA: Não consta nos,20.925,389,truncado,3,,,
+T5,ausente,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-21T14:21:38,0.0,0.95,texto_livre,O programa oferece certificado internacional?,Não consta nos documentos.,41.075,337,ok,1,,,
+T1,simples,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-22T16:05:53,0.0,0.95,texto_estruturado,Qual é o prazo de inscrição do programa?,RESPOSTA: Não consta nos documentos,21.268,468,truncado,1,,,
+T2,lista,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-22T16:09:09,0.0,0.95,texto_livre,Quais documentos são necessários para se inscrever?,Não consta nos documentos.,180.611,315,ok,1,,,
+T3,regra,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-22T16:10:56,0.0,0.95,texto_livre,Qual é a nota mínima para aprovação no processo seletivo?,Não consta nos documentos.,91.565,352,ok,1,,,
+T3,regra,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-22T16:11:48,0.0,0.95,texto_estruturado,Qual é a nota mínima para aprovação no processo seletivo?,RESPOSTA: Não consta nos documentos. |,37.311,473,truncado,1,,,
+T4,condicao,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-22T16:14:43,0.0,0.95,texto_estruturado,Quem tem prioridade na distribuição das bolsas?,RESPOSTA: Não consta nos,154.283,468,truncado,1,,,
+T5,ausente,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-22T16:16:41,0.8,0.95,estruturado,O programa oferece certificado internacional?,RESPOSTA: Não consta nos documentos. INC,102.696,386,truncado,1,,,
+T5,ausente,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-22T16:19:30,0.0,0.95,texto_estruturado,O programa oferece certificado internacional?,RESPOSTA: Não consta nos documentos.,148.612,465,truncado,3,,,
+T6,composta,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-22T16:26:47,0.0,0.95,texto_livre,Quantas bolsas serão oferecidas e qual a duração do programa?,Não consta nos documentos.,399.472,337,ok,3,,,
+T6,composta,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-22T16:27:16,0.8,0.95,estruturado,Quantas bolsas serão oferecidas e qual a duração do programa?,RESPOSTA: Não consta nos,10.746,393,truncado,2,,,
+T6,composta,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-22T16:27:42,0.0,0.95,texto_estruturado,Quantas bolsas serão oferecidas e qual a duração do programa?,Format the Output:**     *   Format,11.405,472,truncado,1,,,
+T7,inferencia_calculo,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-22T16:29:47,0.0,0.95,texto_livre,"Se eu tirar 6 na prova e 8 na entrevista, passo?",Não consta nos documentos.,105.592,331,ok,3,,,
+T7,inferencia_calculo,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-22T16:32:14,0.8,0.95,estruturado,"Se eu tirar 6 na prova e 8 na entrevista, passo?",RESPOSTA: Não consta nos documentos. ,116.049,395,truncado,3,,,
+T7,inferencia_calculo,C_fewshot_rigido,v2.0_fewshot,52a77eee,2026-12-22T16:33:58,0.0,0.95,texto_estruturado,"Se eu tirar 6 na prova e 8 na entrevista, passo?",RESPOSTA: Não consta nos,83.449,474,truncado,2,,,
+T8,fora_escopo,A_baseline_texto,v1.0_baseline,4b92b675,2026-12-22T17:40:05,0.0,0.95,texto_livre,Qual é a capital da França?,Não consta nos documentos.,33.229,338,ok,2,,,
+T8,fora_escopo,B_estruturado_criativo,v1.0_estruturado,b8511f88,2026-12-22T17:40:25,0.8,0.95,estruturado,Qual é a capital da França?,,0.274,,erro,3,"429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 11h19m33.102731857s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://aistudio.google.com/docs/rate-limits""
+}
+, violations {
+  description: ""Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.""
+  quota_metric: ""generativelanguage.googleapis.com/generate_content_free_tier_requests""
+  quota_id: ""GenerateRequestsPerDayPerProjectPerModel-FreeTier""
+  quota_dimensions {
+    key: ""model""
+    value: ""gemini-3.8-flash""
+  }
+  quota_dimensions {
+    key: ""location""
+    value: ""global""
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 40773
+}
+]",,
