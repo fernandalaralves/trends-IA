@@ -95,3 +95,8 @@ python src/avaliar_resultados.py
 - A coluna `tokens` foi preenchida via `usage_metadata` do SDK.
 - A Config B truncou respostas estruturadas em alguns casos por causa de `max_output_tokens = 256`.
 
+## Status do Nível Intermediário
+- Plano de testes documentado em `docs/PLANO_TESTES.md`.
+- Configurações A, B e C implementadas e em execução.
+- Testes parciais concluídos (T1–T7 completos; T8–T10 pendentes por limite de cota da API).
+- Análise estatística em `src/analisar_resultados.py`.
